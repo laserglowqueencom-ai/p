@@ -10,7 +10,7 @@ const MEDIA_PATHS = {
   },
   banners: ["assets/banners/baner.webp", "assets/banners/banner2222.webp", ""],
   services: {
-    1: "", 2: "assets/photos/hydra-facial.webp", 3: "", 4: "", 5: "", 6: "assets/photos/bibi-glow-glass-skin-facial.webp", 7: "assets/photos/mole-wart-skin-tag-removal.webp",
+    1: "", 2: "assets/photos/hydra-facial.webp", 3: "assets/photos/Laser_Hair_Removal__1_compressed.webp", 4: "assets/photos/co2.webp", 5: "", 6: "assets/photos/bibi-glow-glass-skin-facial.webp", 7: "assets/photos/mole-wart-skin-tag-removal.webp",
     8: "assets/photos/pico-laser-freckles-and-spots-removal.webp", 9: "assets/photos/pico-laser-tattoo-removal.webp", 10: "assets/photos/plasma-fibroblast-skin-tightening.webp", 11: "assets/photos/pico-laser-stretch-marks-removal.webp", 12: "assets/photos/hijama-cupping-therapy.webp", 13: ""
   },
   serviceNames: {
