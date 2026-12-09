@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>লেজার গ্লো কুইন | মেডিকেল অ্যাস্টেটিক্স ও হিজামা থেরাপি</title>
+  <meta name="description" content="MBBS ডাক্তারের তত্ত্বাবধানে লেজার, স্কিন কেয়ার ও সুন্নতি হিজামা থেরাপি।"/>
+  <meta property="og:title" content="লেজার গ্লো কুইন"/>
+  <meta property="og:description" content="আধুনিক লেজার ও স্কিন ট্রিটমেন্ট, প্রফেশনাল হিজামা থেরাপি ও ত্বকের যত্ন।"/>
+  <meta property="og:type" content="website"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="website-root">
+  <section id="sec-topbar" class="topbar">
+    <span id="topbarText" data-text-key="topbar.text">🎯 প্রথম ভিজিটে ২০% ছাড়! সীমিত সময়ের বিশেষ অফার — আজই বুক করুন</span>
+    <a href="#sec-appointment" id="topbarBtn" data-text-key="topbar.btnText">এখনই বুক করুন →</a>
+  </section>
+
+  <nav id="sec-navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark" id="brandLogoMark" aria-hidden="true"></span>
+        <span id="brandNameText" class="brand-name">
+          <span class="brand-name-primary">লেজার গ্লো কুইন</span>
+          <span class="brand-name-secondary">HijamaPlus</span>
+        </span>
+      </a>
+      <ul class="nav-links" id="mainNavLinks"><li><a href="#sec-banner">হোম</a></li></ul>
+      <div class="nav-right">
+        <button id="adminHeaderPlusBtn" class="admin-hidden-btn" title="নতুন চিকিৎসা সেবা যোগ করুন" onclick="openAddServiceModal()"><i class="fas fa-plus"></i></button>
+        <a href="tel:+8801913147248" class="nav-phone" id="navPhone"><i class="fas fa-phone"></i> 01913147248</a>
+        <a href="https://wa.me/8801913147248" class="btn-wa" id="navWa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="#sec-appointment" class="btn-appt" data-text-key="nav.apptBtn"><i class="fas fa-calendar-check"></i> <span class="editable-label" data-text-key="nav.apptBtnText">অ্যাপয়েন্টমেন্ট নিন</span></a>
+      </div>
+      <div class="mobile-header-actions">
+        <a href="https://wa.me/8801913147248" class="mobile-wa-button" id="mobileWa" aria-label="WhatsApp-এ যোগাযোগ" title="WhatsApp-এ যোগাযোগ"><i class="fab fa-whatsapp"></i></a>
+        <a href="#sec-appointment" class="btn-appt mobile-order-button"><i class="fas fa-calendar-check"></i> <span class="editable-label" data-text-key="nav.apptBtnText">অ্যাপয়েন্টমেন্ট নিন</span></a>
+        <button type="button" class="mobile-menu-button" id="mobileMenuButton" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="mainNavLinks" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-sections-wrapper">
+    <header id="sec-banner" class="sortable-section" data-sec-name="ক্লিনিক ব্যানার">
+      <div class="yt-banner-container" id="bannerContainer">
+        <div class="banner-slider-track" id="bannerSliderTrack"></div>
+        <button class="banner-arrow prev" onclick="slideBannerManual(-1)" aria-label="আগের স্লাইড"><i class="fas fa-chevron-left"></i></button>
+        <button class="banner-arrow next" onclick="slideBannerManual(1)" aria-label="পরের স্লাইড"><i class="fas fa-chevron-right"></i></button>
+        <div class="banner-dots" id="bannerDots"></div>
+      </div>
+    </header>
+
+    <section id="sec-cats" class="sortable-section" data-sec-name="ক্যাটাগরি ফিল্টার">
+      <div class="cats-row" id="categoryRow"></div>
+    </section>
+
+    <section id="sec-services" class="sortable-section" data-sec-name="চিকিৎসা সেবা ও মূল্য">
+      <div class="sec-top">
+        <div class="sec-tag" data-text-key="servicesSection.tag">🔬 আমাদের বিশেষায়িত সেবা</div>
+        <h2 data-text-key="servicesSection.title">অত্যাধুনিক লেজার ও স্কিন ট্রিটমেন্ট</h2>
+        <p data-text-key="servicesSection.desc">কার্বন লেজার, হাইড্রাফেসিয়াল, হেয়ার রিমুভাল, অ্যাকনে স্কার ও হিজামা থেরাপি।</p>
+      </div>
+      <div class="srv-grid" id="sg"></div>
+    </section>
+
+    <section id="sec-about" class="sortable-section" data-sec-name="ক্লিনিক পরিচিতি">
+      <div class="sec-top">
+        <div class="sec-tag" id="aboutTag" data-text-key="about.tag">⭐ আমাদের বিশেষত্ব</div>
+        <h2 id="aboutTitle" data-text-key="about.title">আমাদের আধুনিক চিকিৎসা কেন্দ্র ও বিশেষজ্ঞ ডাক্তার দল</h2>
+        <p id="aboutDesc" data-text-key="about.desc">পরিষ্কার, স্বাস্থ্যসম্মত ও আধুনিক মেডিকেল পরিবেশে ব্যক্তিকেন্দ্রিক চিকিৎসা ও ফলোআপ।</p>
+      </div>
+      <div class="clinic-grid">
+        <div class="video-container">
+          <div class="intro-highlights">
+            <h3 data-text-key="about.highlightTitle">নিরাপদ ও আধুনিক চিকিৎসা সেবা</h3>
+            <p data-text-key="about.highlightDesc">ব্যক্তিকেন্দ্রিক চিকিৎসা পরিকল্পনা, পরিষ্কার স্টেরাইল পরিবেশ এবং ডাক্তার তত্ত্বাবধান।</p>
+            <ul>
+              <li data-text-key="about.highlightItem1"><i class="fas fa-microscope"></i> <span>নির্ভুল স্কিন ও মেডিকেল মূল্যায়ন</span></li>
+              <li data-text-key="about.highlightItem2"><i class="fas fa-user-md"></i> <span>অভিজ্ঞ MBBS ডাক্তারের তত্ত্বাবধান</span></li>
+              <li data-text-key="about.highlightItem3"><i class="fas fa-shield-virus"></i> <span>সম্পূর্ণ স্টেরাইল ও স্বাস্থ্যসম্মত পরিবেশ</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="clinic-features" id="aboutFeatures"></div>
+      </div>
+    </section>
+
+    <section id="sec-reviews" class="sortable-section" data-sec-name="রোগীর অভিজ্ঞতা">
+      <div class="sec-top">
+        <div class="sec-tag" data-text-key="reviewsSection.tag">💬 সন্তুষ্ট রোগীর রিভিউ</div>
+        <h2 data-text-key="reviewsSection.title">চিকিৎসা পরবর্তী বাস্তব অভিজ্ঞতা</h2>
+      </div>
+      <div class="rev-grid" id="reviewsGrid"></div>
+    </section>
+
+    <section id="sec-map" class="sortable-section" data-sec-name="চেম্বারের ঠিকানা">
+      <div class="sec-top">
+        <div class="sec-tag" data-text-key="mapSection.tag">📍 ক্লিনিকের ঠিকানা</div>
+        <h2 data-text-key="mapSection.title">আমাদের চিকিৎসা চেম্বার</h2>
+      </div>
+      <div class="map-card">
+        <iframe src="https://maps.google.com/maps?q=%E0%A6%AE%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%BE+%E0%A6%B9%E0%A6%BF%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE+%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1+%E0%A6%B2%E0%A7%87%E0%A6%9C%E0%A6%BE%E0%A6%B0+%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8+%E0%A6%95%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0,+%E0%A7%AA/%E0%A6%95,+Azimpur+Rd,+Dhaka+1211&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ক্লিনিক মানচিত্র"></iframe>
+        <div class="map-actions">
+          <span id="mapAddressText">📍 মক্কা হিজামা এন্ড লেজার স্কিন কেয়ার, ৪/ক, Azimpur Rd, Dhaka 1211 — শনি–বৃহস্পতি: সকাল ৯টা – রাত ৯টা</span>
+          <a id="mapDirectionLink" href="https://maps.app.goo.gl/mpPNYT4m4DH4VpFZ9?g_st=ic" target="_blank" rel="noopener noreferrer" data-text-key="mapSection.directionText">দিকনির্দেশনা <i class="fas fa-location-arrow"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-appointment" class="sortable-section" data-sec-name="অ্যাপয়েন্টমেন্ট ও যোগাযোগ">
+      <div class="appt-inn">
+        <div>
+          <div class="sec-tag" data-text-key="apptSection.tag">📞 অ্যাপয়েন্টমেন্ট ও যোগাযোগ</div>
+          <h2 style="margin:10px 0" data-text-key="apptSection.title">আপনার চিকিৎসা অ্যাপয়েন্টমেন্ট নিন</h2>
+          <p style="color:#555;margin-bottom:15px" data-text-key="apptSection.desc">লেজার বা হিজামা সম্পর্কে আলোচনা করতে কল বা WhatsApp করুন।</p>
+          <p><i class="fas fa-phone"></i> <span data-text-key="apptSection.phoneLabel">মোবাইল:</span> <a href="tel:+8801913147248"><strong id="infoPhone">01913147248</strong></a></p>
+          <p><i class="fab fa-whatsapp"></i> <span data-text-key="apptSection.waLabel">WhatsApp:</span> <a href="https://wa.me/8801913147248"><strong id="infoWa">8801913147248</strong></a></p>
+          <p><i class="fas fa-map-marker-alt"></i> <span data-text-key="apptSection.addrLabel">ঠিকানা:</span> <a id="infoAddressLink" href="https://maps.app.goo.gl/mpPNYT4m4DH4VpFZ9?g_st=ic" target="_blank" rel="noopener noreferrer"><strong id="infoAddress">মক্কা হিজামা এন্ড লেজার স্কিন কেয়ার, ৪/ক, Azimpur Rd, Dhaka 1211</strong></a></p>
+        </div>
+        <form class="appt-form" id="appointmentForm" onsubmit="handleAppointmentSubmit(event)">
+          <h3 data-text-key="apptSection.formTitle">📋 অ্যাপয়েন্টমেন্ট বুকিং ফরম</h3>
+          <input type="text" id="custName" placeholder="রোগীর পূর্ণ নাম *" required/>
+          <input type="tel" id="custPhone" placeholder="মোবাইল নম্বর *" required/>
+          <select id="custService"></select>
+          <input type="text" id="custAddress" placeholder="আপনার ঠিকানা"/>
+          <textarea id="custMsg" rows="3" placeholder="আপনার ত্বকের সমস্যা (ব্রণ, আঁচিল, তিল, মেছতার দাগ, ব্রণকুলা ইত্যাদি)" aria-label="আপনার ত্বকের সমস্যা"></textarea>
+          <button type="submit" id="apptSubmitBtn" class="btn-appt" style="width:100%;justify-content:center" disabled><i class="fab fa-whatsapp"></i> <span data-text-key="apptSection.submitText">অ্যাপয়েন্টমেন্ট পাঠান</span></button>
+          <div id="apptValidationHint" class="appt-validation-hint" aria-live="polite"></div>
+          <div id="bookingStatus" style="font-size:12px;margin-top:8px;color:#27ae60;font-weight:600"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="sec-footer">
+    <div class="foot-inn">
+      <div>
+        <h3 id="footBrandName">লেজার গ্লো কুইন | HijamaPlus</h3>
+        <p data-text-key="footer.desc">MBBS ডাক্তারের তত্ত্বাবধানে আধুনিক লেজার, স্কিন রিজুভেনেশন ও সুন্নতি হিজামা থেরাপি।</p>
+      </div>
+      <div>
+        <h4 data-text-key="footer.contactTitle">চেম্বারে যোগাযোগ</h4>
+        <p><span data-text-key="footer.phoneLabel">ফোন:</span> <a id="footPhone" href="tel:+8801913147248">01913147248</a></p>
+        <p id="footAddress">ঠিকানা: [আপনার চেম্বারের ঠিকানা] | শনি–বৃহস্পতি: সকাল ৯টা – রাত ৯টা</p>
+      </div>
+    </div>
+    <div class="fbot"><span id="footerAdminTrigger" data-text-key="footer.copyright" title="অ্যাডমিন প্যানেল খুলতে এখানে ডাবল ক্লিক করুন">© ২০২৬ লেজার গ্লো কুইন | HijamaPlus</span></div>
+  </footer>
+</div>
+
+<div id="live-chat-wrap">
+  <button id="chat-launcher-btn" onclick="toggleChatWindow()"><i class="fas fa-headset"></i> <span data-text-key="chat.launcherText">সাপোর্ট</span></button>
+  <div id="chat-window" class="chat-window hidden">
+    <div class="chat-header">
+      <div class="chat-agent">
+        <span class="chat-status-dot"></span>
+        <div>
+          <strong data-text-key="chat.agentTitle">ক্লিনিক কেয়ার</strong>
+          <div id="chatVisitorIdBadge" class="chat-visitor-id"></div>
+        </div>
+      </div>
+      <div class="chat-top-links">
+        <a href="tel:+8801913147248" id="chatCallLink" title="সরাসরি কল"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/8801913147248" id="chatWaLink" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://wa.me/8801913147248" id="chatMsLink" target="_blank" title="অ্যাপয়েন্টমেন্ট"><i class="fas fa-calendar-check"></i></a>
+        <button type="button" class="chat-close" onclick="toggleChatWindow()">×</button>
+      </div>
+    </div>
+    <div id="chatChannelsBar" class="chat-channels-bar hidden"></div>
+    <div id="chatExternalFrameWrap" class="chat-external-wrap hidden"></div>
+    <div id="chatBuiltinWrap" class="chat-builtin-wrap">
+      <div class="chat-body" id="chatBody"><div class="cmsg bot" id="chatWelcomeMsg" data-text-key="chat.welcomeMsg">লেজার গ্লো কুইন-এ স্বাগতম! লেজার, স্কিন কেয়ার, হিজামা ও ডাক্তার পরামর্শ নিতে আমরা প্রস্তুত।</div></div>
+      <div class="chat-media-preview hidden" id="chatMediaPreview"></div>
+      <div class="chat-footer">
+        <label class="chat-media-btn" title="ফাইল / ছবি পাঠান"><i class="fas fa-paperclip"></i><input type="file" id="chatFileInput" hidden accept="*/*" onchange="handleChatFileAttach(event)"/></label>
+        <label class="chat-media-btn" title="অডিও পাঠান"><i class="fas fa-microphone"></i><input type="file" id="chatAudioInput" hidden accept="audio/*" onchange="handleChatFileAttach(event)"/></label>
+        <label class="chat-media-btn" title="ভিডিও পাঠান"><i class="fas fa-video"></i><input type="file" id="chatVideoInput" hidden accept="video/*" onchange="handleChatFileAttach(event)"/></label>
+        <input type="text" id="chatInput" placeholder="মেসেজ লিখুন..." onkeydown="if(event.key==='Enter') sendChatMessage()"/>
+        <button type="button" onclick="sendChatMessage()"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="pixel-container" aria-hidden="true"></div>
+<script src="js/media-paths.js"></script>
+<script src="js/content.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/site.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
