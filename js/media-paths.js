@@ -10,8 +10,8 @@ const MEDIA_PATHS = {
   },
   banners: ["assets/banners/banner2222.webp", "", ""],
   services: {
-    1: "assets/photos/__2_compressed.webp", 2: "assets/photos/hydra-facial.webp", 3: "assets/photos/Laser_Hair_Removal__1_compressed.webp", 4: "assets/photos/co2.webp", 5: "assets/photos/PRP + Microneedling.webp", 6: "assets/photos/bibi-glow-glass-skin-facial.webp", 7: "assets/photos/mole-wart-skin-tag-removal.webp",
-    8: "assets/photos/pico-laser-freckles-and-spots-removal.webp", 9: "assets/photos/pico-laser-tattoo-removal.webp", 10: "assets/photos/plasma-fibroblast-skin-tightening.webp", 11: "assets/photos/pico-laser-stretch-marks-removal.webp", 12: "assets/photos/hijama-cupping-therapy.webp", 13: ""
+    1: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM.jpeg", 2: "assets/photos/hydra-facial.webp", 3: "assets/photos/Laser_Hair_Removal__1_compressed.webp", 4: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.40 AM (1).jpeg", 5: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM.jpeg", 6: "assets/photos/bibi-glow-glass-skin-facial.webp", 7: "assets/photos/mole-wart-skin-tag-removal.webp",
+    8: "assets/photos/pico-laser-freckles-and-spots-removal.webp", 9: "assets/photos/pico-laser-tattoo-removal.webp", 10: "assets/photos/plasma-fibroblast-skin-tightening.webp", 11: "assets/photos/pico-laser-stretch-marks-removal.webp", 12: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM (1).jpeg", 13: ""
   },
   serviceNames: {
     1: "Carbon Laser Facial",
