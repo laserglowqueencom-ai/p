@@ -35,7 +35,7 @@ function init5SecAutoChat() {
   if (wa) wa.href = cs.whatsappLink || `https://wa.me/${c.contact.whatsapp}`;
   if (order) order.href = `https://wa.me/${c.contact.whatsapp}`;
 
-  const delayMs = Math.max(1, Number(cs.autoOpenDelaySec) || 5) * 1000;
+  const delayMs = Math.max(1, Number(cs.autoOpenDelaySec) || 30) * 1000;
   clearTimeout(chatAutoOpenTimer);
   chatAutoOpenTimer = setTimeout(() => {
     const win = document.getElementById('chat-window');
