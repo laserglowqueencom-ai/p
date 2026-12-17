@@ -63,22 +63,57 @@ const SITE_MEDIA = {
 
 (() => {
   const nonEmpty = (value) => typeof value === 'string' && value.trim() !== '';
+
+  // GitHub Pages এবং লোকালহোস্টের রিপোজিটরি পাথ সঠিকভাবে পাওয়ার হেল্পার
+  const getRepositoryBasePath = () => {
+    try {
+      let path = window.location.pathname || '/';
+      // যদি ফাইলের নাম থাকে (যেমন index.html), সেটি বাদ দিয়ে ডিরেক্টরি বের করা
+      path = path.replace(/\/[^/]+\.[^/]+$/, '/');
+      if (!path.endsWith('/')) path += '/';
+      return window.location.origin + path;
+    } catch (_) {
+      return document.baseURI || './';
+    }
+  };
+
   const mediaUrl = (value) => {
     if (!nonEmpty(value)) return '';
-    const source = value.trim();
+    let source = value.trim();
     if (source.startsWith('<svg')) {
       return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(source)}`;
     }
-    // Resolve local asset paths consistently, including when the page is hosted in a subdirectory.
-    try { return new URL(source, document.baseURI).href; } catch (_) { return source; }
+    if (source.startsWith('data:') || source.startsWith('http://') || source.startsWith('https://')) {
+      return source;
+    }
+
+    // শুরুর './' বা '/' বাদ দেওয়া যাতে রিপোজিটরি ফোল্ডার থেকে পাথ না হারায়
+    source = source.replace(/^\.?\//, '');
+
+    // হোয়াটসঅ্যাপ ইমেজের স্পেস এবং ব্র্যাকেটকে ব্রাউজার-বান্ধব URL এ এনকোড করা
+    try {
+      source = encodeURI(decodeURI(source));
+    } catch (_) {
+      source = encodeURI(source);
+    }
+
+    try {
+      return new URL(source, getRepositoryBasePath()).href;
+    } catch (_) {
+      return getRepositoryBasePath() + source;
+    }
   };
+
   const safeImage = (source, alt, className = '') => {
     const img = document.createElement('img');
     img.src = source;
     img.alt = alt || '';
     img.loading = 'lazy';
     if (className) img.className = className;
-    img.addEventListener('error', () => img.remove(), { once: true });
+    img.addEventListener('error', () => {
+      console.warn('Failed to load image at:', source);
+      img.remove();
+    }, { once: true });
     return img;
   };
 
