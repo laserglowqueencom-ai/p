@@ -10,8 +10,8 @@ const MEDIA_PATHS = {
   },
   banners: ["assets/banners/WhatsApp Image 2026-12-15 at 1.03.12 AM.jpeg", "", ""],
   services: {
-    1: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM.jpeg", 2: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.49 AM (1).jpeg",3: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.41 AM (1).jpeg", 4: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.40 AM (1).jpeg", 5: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM.jpeg", 6: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.46 AM.jpeg", 7: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.42 AM (1).jpeg",
-    8: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM (1).jpeg", 9: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.45 AM (1).jpeg", 10: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.45 AM.jpeg", 11: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.47 AM (1).jpeg", 12: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM (1).jpeg", 13: ""
+    1: "assets/photos/1.webp", 2: "assets/photos/2.webp",3: "assets/photos/3.webp", 4: "assets/photos/4.webp", 5: "assets/photos/5.webp", 6: "assets/photos/6.webp", 7: "assets/photos/7.webp",
+    8: "assets/photos/8.webp", 9: "assets/photos/9.webp", 10: "assets/photos/10.webp", 11: "assets/photos/11.webp", 12: "assets/photos/12.webp", 13: ""
   }, 
   serviceNames: {
     1: "Carbon Laser Facial",
