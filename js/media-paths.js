@@ -104,16 +104,17 @@ const SITE_MEDIA = {
     }
   };
 
-  const safeImage = (source, alt, className = '') => {
+  const safeImage = (source, alt, className = '', { loading = 'lazy', fetchPriority = 'auto' } = {}) => {
     const img = document.createElement('img');
-    img.src = source;
     img.alt = alt || '';
-    img.loading = 'lazy';
+    img.loading = loading;
+    img.fetchPriority = fetchPriority;
     if (className) img.className = className;
     img.addEventListener('error', () => {
       console.warn('Failed to load image at:', source);
       img.remove();
     }, { once: true });
+    img.src = source;
     return img;
   };
 
@@ -215,7 +216,10 @@ const SITE_MEDIA = {
       const slide = document.createElement('div');
       slide.className = 'banner-slide' + (item.hidden && isHideShow ? ' admin-item-hidden-preview' : '');
       slide.dataset.bannerIndex = String(item.index);
-      slide.append(safeImage(item.source, `Clinic banner ${item.index + 1}`));
+      const image = safeImage(item.source, `Clinic banner ${item.index + 1}`, '', item === visibleItems[0]
+        ? { loading: 'eager', fetchPriority: 'high' }
+        : undefined);
+      slide.append(image);
       const overlay = document.createElement('div');
       overlay.className = 'banner-overlay';
       slide.append(overlay);

@@ -240,8 +240,15 @@ function renderBanners() {
   const dots = document.getElementById('bannerDots');
   if (!track) return;
   const banners = m.banners?.length ? m.banners : [];
+  if (!banners.length) {
+    clearInterval(bannerTimer);
+    if (track.querySelector('[data-initial-banner]')) return;
+    track.replaceChildren();
+    if (dots) dots.replaceChildren();
+    return;
+  }
   track.innerHTML = banners
-    .map((b, i) => `<div class="banner-slide" data-banner-index="${i}">${b.image ? `<img src="${b.image}" alt="ক্লিনিক ব্যানার ${i + 1}" onerror="this.style.display='none'"/>` : ''}<div class="banner-overlay"></div></div>`)
+    .map((b, i) => `<div class="banner-slide" data-banner-index="${i}">${b.image ? `<img src="${b.image}" alt="ক্লিনিক ব্যানার ${i + 1}" loading="${i === 0 ? 'eager' : 'lazy'}" fetchpriority="${i === 0 ? 'high' : 'auto'}" decoding="async" onerror="this.style.display='none'"/>` : ''}<div class="banner-overlay"></div></div>`)
     .join('');
   if (dots) {
     dots.innerHTML = banners

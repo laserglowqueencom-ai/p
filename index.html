@@ -15,6 +15,7 @@
   <meta property="og:title" content="লেজার গ্লো কুইন"/>
   <meta property="og:description" content="আধুনিক লেজার ও স্কিন ট্রিটমেন্ট, প্রফেশনাল হিজামা থেরাপি ও ত্বকের যত্ন।"/>
   <meta property="og:type" content="website"/>
+  <link rel="preload" as="image" href="assets/banners/b1.webp" fetchpriority="high"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet"/>
@@ -55,7 +56,12 @@
   <main id="main-sections-wrapper">
     <header id="sec-banner" class="sortable-section" data-sec-name="ক্লিনিক ব্যানার">
       <div class="yt-banner-container" id="bannerContainer">
-        <div class="banner-slider-track" id="bannerSliderTrack"></div>
+        <div class="banner-slider-track" id="bannerSliderTrack">
+          <div class="banner-slide" data-banner-index="0" data-initial-banner>
+            <img src="assets/banners/b1.webp" alt="ক্লিনিক ব্যানার 1" width="1504" height="670" loading="eager" fetchpriority="high" decoding="async"/>
+            <div class="banner-overlay"></div>
+          </div>
+        </div>
         <button class="banner-arrow prev" onclick="slideBannerManual(-1)" aria-label="আগের স্লাইড"><i class="fas fa-chevron-left"></i></button>
         <button class="banner-arrow next" onclick="slideBannerManual(1)" aria-label="পরের স্লাইড"><i class="fas fa-chevron-right"></i></button>
         <div class="banner-dots" id="bannerDots"></div>
@@ -194,10 +200,10 @@
   </div>
 </div>
 <div id="pixel-container" aria-hidden="true"></div>
-<script src="js/media-paths.js"></script>
-<script src="js/content.js"></script>
-<script src="js/chat.js"></script>
-<script src="js/site.js"></script>
-<script src="js/admin.js"></script>
+<script defer src="js/media-paths.js"></script>
+<script defer src="js/content.js"></script>
+<script defer src="js/chat.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/admin.js"></script>
 </body>
 </html>
