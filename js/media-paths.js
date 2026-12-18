@@ -8,7 +8,7 @@ const MEDIA_PATHS = {
     png: "",
     svg: ""
   },
-  banners: ["assets/banners/WhatsApp Image 2026-12-15 at 1.03.12 AM.jpeg", "", ""],
+  banners: ["assets/banners/b1.webp", "", ""],
   services: {
     1: "assets/photos/1.webp", 2: "assets/photos/2.webp",3: "assets/photos/3.webp", 4: "assets/photos/4.webp", 5: "assets/photos/5.webp", 6: "assets/photos/6.webp", 7: "assets/photos/7.webp",
     8: "assets/photos/8.webp", 9: "assets/photos/9.webp", 10: "assets/photos/10.webp", 11: "assets/photos/11.webp", 12: "assets/photos/12.webp", 13: ""
