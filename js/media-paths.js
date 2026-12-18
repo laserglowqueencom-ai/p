@@ -10,8 +10,8 @@ const MEDIA_PATHS = {
   },
   banners: ["assets/banners/WhatsApp Image 2026-12-15 at 1.03.12 AM.jpeg", "", ""],
   services: {
-    1: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM.jpeg", 2: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.47 AM.jpeg", 3: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.41 AM (1).jpeg", 4: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.40 AM (1).jpeg", 5: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM.jpeg", 6: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.49 AM.jpeg", 7: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.42 AM (1).jpeg",
-    8: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM (1).jpeg", 9: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.48 AM.jpeg", 10: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.41 AM.jpeg", 11: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.47 AM (1).jpeg", 12: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM (1).jpeg", 13: ""
+    1: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM.webp", 2: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.47 AM.webp", 3: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.41 AM (1).webp", 4: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.40 AM (1).webp", 5: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM.webp", 6: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.49 AM.webp", 7: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.42 AM (1).webp",
+    8: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.39 AM (1).webp", 9: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.48 AM.webp", 10: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.41 AM.webp", 11: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.47 AM (1).webp", 12: "assets/photos/WhatsApp Image 2026-12-15 at 12.12.43 AM (1).webp", 13: ""
   },
   serviceNames: {
     1: "Carbon Laser Facial",
